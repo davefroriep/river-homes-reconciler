@@ -1,4 +1,4 @@
-const CACHE_NAME = 'riverhomes-reconciler-v11';
+const CACHE_NAME = 'riverhomes-reconciler-v12';
 const ASSETS = [
   './',
   './index.html',
